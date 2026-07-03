@@ -6,7 +6,6 @@ import { BookingForm } from "./components/BookingForm";
 import { FAQAccordion } from "./components/FAQAccordion";
 import { Footer } from "./components/Footer";
 import { Hero } from "./components/Hero";
-import { MagneticButton } from "./components/MagneticButton";
 import { Navbar } from "./components/Navbar";
 import { PackageCard } from "./components/PackageCard";
 import { ProcessTimeline } from "./components/ProcessTimeline";
@@ -155,29 +154,6 @@ export default function App() {
             {siteConfig.customerVehicleBrands.map((brand) => (
               <span key={brand}>{brand}</span>
             ))}
-          </div>
-        </section>
-
-        <section className="section roi-section">
-          <div className="roi-panel">
-            <SectionIntro
-              eyebrow="Website ROI"
-              title="Built to turn attention into appointments."
-              copy="A strong detailing website should not only look beautiful. It should answer objections, prove quality, and make booking feel effortless."
-            />
-            <div className="roi-grid">
-              {[
-                ["Premium first impression", "Cinematic visuals and elevated typography help the business feel worth premium pricing."],
-                ["Clear service packaging", "Visitors can compare services, packages, and best-fit recommendations without guessing."],
-                ["More quote requests", "Repeated CTAs, trust proof, and a short form reduce friction when buyers are ready."],
-              ].map(([title, copy]) => (
-                <article key={title}>
-                  <h3>{title}</h3>
-                  <p>{copy}</p>
-                </article>
-              ))}
-            </div>
-            <MagneticButton href="#quote">Start With a Quote</MagneticButton>
           </div>
         </section>
 

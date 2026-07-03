@@ -249,7 +249,6 @@ h3 {
 .hero-copy,
 .section-intro > p,
 .quote-copy > p,
-.roi-grid p,
 .compare-copy p,
 .service-body p,
 .testimonial-card blockquote,
@@ -369,8 +368,7 @@ h3 {
 
 .service-grid,
 .package-grid,
-.compare-grid,
-.roi-grid {
+.compare-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
@@ -380,11 +378,9 @@ h3 {
 
 .service-card,
 .package-card,
-.roi-grid article,
 .testimonial-card,
 .compare-card,
-.booking-form,
-.roi-panel {
+.booking-form {
   background: linear-gradient(145deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.015));
 }
 
@@ -783,27 +779,6 @@ h3 {
   font-size: clamp(1.2rem, 2vw, 2rem);
 }
 
-.roi-panel {
-  border: 1px solid rgba(200, 169, 107, 0.22);
-  padding: clamp(1.5rem, 5vw, 4rem);
-  background:
-    linear-gradient(135deg, rgba(200, 169, 107, 0.12), transparent 34%),
-    rgba(255, 255, 255, 0.035);
-}
-
-.roi-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-bottom: 2rem;
-}
-
-.roi-grid article {
-  padding: 1.5rem;
-}
-
-.roi-grid h3 {
-  font-size: clamp(1.5rem, 2vw, 2rem);
-}
-
 .quote-section {
   align-items: center;
   background:
@@ -948,8 +923,7 @@ textarea:focus {
   }
 
   .compare-grid,
-  .package-grid,
-  .roi-grid {
+  .package-grid {
     grid-template-columns: 1fr;
   }
 
