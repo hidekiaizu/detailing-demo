@@ -18,14 +18,16 @@ export const siteConfig = {
   customerVehicleBrands: [
     "Porsche",
     "BMW",
-    "Mercedes-Benz",
     "Tesla",
     "Audi",
-    "Lexus",
     "Ferrari",
     "Lamborghini",
     "McLaren",
     "Maserati",
+    "Bentley",
+    "Aston Martin",
+    "Rolls-Royce",
+    "Bugatti",
   ],
   trustIndicators: [
     "Ceramic coating specialists",

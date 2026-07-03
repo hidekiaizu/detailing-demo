@@ -817,7 +817,7 @@ h3 {
   place-items: center;
   width: clamp(12rem, 18vw, 18rem);
   height: 8.5rem;
-  padding: 1.8rem 2rem;
+  padding: 2.2rem 3.2rem;
   opacity: 0.42;
   transform: translateY(0) scale(0.96);
   animation: brand-pop 4.8s ease-in-out infinite;
@@ -846,34 +846,21 @@ h3 {
   transform: translateY(-0.2rem) scale(1.02);
 }
 
+.brand-logo-svg {
+  display: grid;
+  place-items: center;
+}
+
 .brand-logo-card svg {
-  width: 100%;
-  height: 100%;
+  width: 6.5rem;
+  max-width: 100%;
+  height: 4rem;
   overflow: visible;
 }
 
-.brand-logo-card circle,
-.brand-logo-card ellipse,
 .brand-logo-card path {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.brand-logo-card text {
   fill: currentColor;
   stroke: none;
-  font-family: var(--serif);
-  font-size: 24px;
-  letter-spacing: 0.04em;
-  text-anchor: middle;
-}
-
-.brand-logo-card svg[aria-label="Porsche logo"] text,
-.brand-logo-card svg[aria-label="Tesla logo"] text {
-  letter-spacing: 0.24em;
 }
 
 @keyframes brand-scroll {
@@ -1136,7 +1123,12 @@ textarea:focus {
   .brand-logo-card {
     width: 11rem;
     height: 7rem;
-    padding: 1.2rem;
+    padding: 1.5rem 2.4rem;
+  }
+
+  .brand-logo-card svg {
+    width: 5.2rem;
+    height: 3.2rem;
   }
 
   .process-track {

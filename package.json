@@ -12,6 +12,7 @@
     "framer-motion": "latest",
     "react": "latest",
     "react-dom": "latest",
+    "simple-icons": "^16.24.1",
     "typescript": "latest",
     "vite": "latest"
   },
