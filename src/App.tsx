@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { AnimatedCounter } from "./components/AnimatedCounter";
 import { BeforeAfterSlider } from "./components/BeforeAfterSlider";
 import { BookingForm } from "./components/BookingForm";
+import { BrandCarousel } from "./components/BrandCarousel";
 import { FAQAccordion } from "./components/FAQAccordion";
 import { Footer } from "./components/Footer";
 import { Hero } from "./components/Hero";
@@ -136,7 +137,7 @@ export default function App() {
               <SectionIntro
                 eyebrow="Trust"
                 title={`${siteConfig.googleRating} stars from owners who care about the finish.`}
-                copy={`${siteConfig.reviewCount} local reviews represented in a clean, Google-style summary with testimonials, vehicle names, and trust badges.`}
+                copy={`${siteConfig.reviewCount} local reviews represented in a clean, Google-style summary with testimonials, luxury vehicle logos, and trust badges.`}
               />
               <div className="badges">
                 {["Insured", "Appointment-only", "Premium products", "Satisfaction-focused"].map((badge) => (
@@ -150,11 +151,7 @@ export default function App() {
               ))}
             </div>
           </div>
-          <div className="brand-strip" aria-label="Customer vehicle brands">
-            {siteConfig.customerVehicleBrands.map((brand) => (
-              <span key={brand}>{brand}</span>
-            ))}
-          </div>
+          <BrandCarousel />
         </section>
 
         <section id="quote" className="section quote-section">

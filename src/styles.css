@@ -762,21 +762,142 @@ h3 {
   margin-top: 0.25rem;
 }
 
-.brand-strip {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 1rem;
+.brand-carousel {
+  position: relative;
   margin-top: 5rem;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
+  overflow: hidden;
 }
 
-.brand-strip span {
-  padding: 1.6rem 0;
-  text-align: center;
-  color: rgba(255, 255, 255, 0.42);
+.brand-carousel-heading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0 0;
+}
+
+.brand-carousel-heading span {
+  width: 2.3rem;
+  height: 1px;
+  background: var(--accent);
+}
+
+.brand-carousel-heading p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.56);
+  font-size: 0.66rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.brand-carousel-window {
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
+}
+
+.brand-carousel-window::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 50%, rgba(200, 169, 107, 0.14), transparent 28rem);
+}
+
+.brand-carousel-track {
+  display: flex;
+  width: max-content;
+  animation: brand-scroll 34s linear infinite;
+}
+
+.brand-logo-card {
+  display: grid;
+  place-items: center;
+  width: clamp(12rem, 18vw, 18rem);
+  height: 8.5rem;
+  padding: 1.8rem 2rem;
+  opacity: 0.42;
+  transform: translateY(0) scale(0.96);
+  animation: brand-pop 4.8s ease-in-out infinite;
+  animation-delay: calc(var(--brand-index, 0) * -0.4s);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.brand-logo-card:nth-child(2n) {
+  --brand-index: 2;
+}
+
+.brand-logo-card:nth-child(3n) {
+  --brand-index: 3;
+}
+
+.brand-logo-card:nth-child(4n) {
+  --brand-index: 4;
+}
+
+.brand-logo-card:nth-child(5n) {
+  --brand-index: 5;
+}
+
+.brand-logo-card:hover {
+  opacity: 0.9;
+  transform: translateY(-0.2rem) scale(1.02);
+}
+
+.brand-logo-card svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.brand-logo-card circle,
+.brand-logo-card ellipse,
+.brand-logo-card path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.brand-logo-card text {
+  fill: currentColor;
+  stroke: none;
   font-family: var(--serif);
-  font-size: clamp(1.2rem, 2vw, 2rem);
+  font-size: 24px;
+  letter-spacing: 0.04em;
+  text-anchor: middle;
+}
+
+.brand-logo-card svg[aria-label="Porsche logo"] text,
+.brand-logo-card svg[aria-label="Tesla logo"] text {
+  letter-spacing: 0.24em;
+}
+
+@keyframes brand-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes brand-pop {
+  0%,
+  100% {
+    opacity: 0.34;
+    transform: translateY(0) scale(0.94);
+  }
+
+  45%,
+  58% {
+    opacity: 0.76;
+    transform: translateY(-0.2rem) scale(1.02);
+  }
 }
 
 .quote-section {
@@ -931,8 +1052,8 @@ textarea:focus {
     transform: none;
   }
 
-  .brand-strip {
-    grid-template-columns: repeat(3, 1fr);
+  .brand-logo-card {
+    width: 13.5rem;
   }
 }
 
@@ -1008,8 +1129,14 @@ textarea:focus {
     border-top: 1px solid var(--line);
   }
 
-  .brand-strip {
-    grid-template-columns: repeat(2, 1fr);
+  .brand-carousel {
+    margin-top: 3rem;
+  }
+
+  .brand-logo-card {
+    width: 11rem;
+    height: 7rem;
+    padding: 1.2rem;
   }
 
   .process-track {
@@ -1044,5 +1171,10 @@ textarea:focus {
 
   .preloader {
     display: none;
+  }
+
+  .brand-carousel-track,
+  .brand-logo-card {
+    animation: none;
   }
 }
