@@ -16,11 +16,6 @@ export const siteConfig = {
   googleRating: "4.9",
   reviewCount: "186",
   customerVehicleBrands: ["Porsche", "BMW", "Mercedes-Benz", "Tesla", "Audi", "Lexus"],
-  painPoints: [
-    "Outdated websites make premium work feel ordinary.",
-    "Hidden pricing slows down serious buyers.",
-    "Weak proof leaves owners comparing only on price.",
-  ],
   trustIndicators: [
     "Ceramic coating specialists",
     "Paint correction experts",

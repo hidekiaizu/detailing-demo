@@ -79,31 +79,6 @@ export default function App() {
       <main>
         <Hero />
 
-        <section id="about" className="section problem-section">
-          <div className="problem-grid">
-            <SectionIntro
-              eyebrow="The business case"
-              title="Your detailing work already looks premium. Your website should make customers feel that before they ever call."
-              copy="This demo is built to help a studio show trust, pricing clarity, proof, and a frictionless path to a quote without losing the artistic feel that makes premium work memorable."
-            />
-            <div className="pain-panel">
-              {siteConfig.painPoints.map((point, index) => (
-                <motion.div
-                  key={point}
-                  className="pain-item"
-                  initial={false}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.55, delay: index * 0.12 }}
-                >
-                  <span>0{index + 1}</span>
-                  <p>{point}</p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
-
         <section id="services" className="section services-section">
           <SectionIntro
             eyebrow="Services"

@@ -353,7 +353,6 @@ h3 {
   font-size: 1.05rem;
 }
 
-.problem-grid,
 .trust-layout,
 .quote-section {
   display: grid;
@@ -362,28 +361,10 @@ h3 {
   align-items: start;
 }
 
-.pain-panel {
-  border-left: 1px solid var(--line);
-}
-
-.pain-item {
-  display: grid;
-  grid-template-columns: 3rem 1fr;
-  gap: 1.25rem;
-  padding: 1.6rem 0 1.6rem 1.6rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.pain-item span,
 .process-card p {
   color: var(--accent);
   font-size: 0.8rem;
   letter-spacing: 0.16em;
-}
-
-.pain-item p {
-  color: rgba(255, 255, 255, 0.78);
-  line-height: 1.6;
 }
 
 .service-grid,
@@ -1029,7 +1010,6 @@ textarea:focus {
     padding: 4.5rem 1rem;
   }
 
-  .problem-grid,
   .trust-layout,
   .quote-section,
   .field-pair {
