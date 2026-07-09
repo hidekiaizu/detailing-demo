@@ -12,7 +12,17 @@ export function ProcessTimeline() {
       <motion.div className="process-track" style={{ x }}>
         {siteConfig.process.map((item, index) => (
           <article key={item.step} className="process-card">
-            <div className={`process-visual generated-asset process-${index + 1}`} />
+            {item.image ? (
+              <img
+                className="process-visual process-photo"
+                src={item.image}
+                alt={`${item.title} detailing process`}
+                loading="lazy"
+                style={{ objectPosition: item.imagePosition ?? "center" }}
+              />
+            ) : (
+              <div className={`process-visual generated-asset process-${index + 1}`} />
+            )}
             <p>{item.step}</p>
             <h3>{item.title}</h3>
             <span>{item.copy}</span>

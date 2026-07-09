@@ -44,15 +44,15 @@ function BrandLogo({ brand }: { brand: string }) {
   );
 }
 
-export function BrandCarousel() {
+export function BrandCarousel({ className = "" }: { className?: string }) {
   const brands = siteConfig.customerVehicleBrands.filter((brand) => brand in brandIcons);
-  const loopingBrands = [...brands, ...brands, ...brands];
+  const loopingBrands = [...brands, ...brands];
 
   return (
-    <section className="brand-carousel" aria-label="Luxury car brands the studio has worked on">
-      <div className="brand-carousel-heading">
-        <span />
-        <p>Luxury vehicles serviced</p>
+    <section className={`brand-carousel ${className}`.trim()} aria-label="Luxury car brands the studio has worked on">
+      <div className="brand-carousel-copy">
+        <p className="brand-carousel-kicker">Trusted by owners of premium vehicles</p>
+        <a href="#results">See results</a>
       </div>
       <div className="brand-carousel-window">
         <div className="brand-carousel-track">

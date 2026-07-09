@@ -12,13 +12,13 @@ export function Footer() {
         <p>{siteConfig.instagram}</p>
       </div>
       <nav aria-label="Footer navigation">
-        {["About", "Services", "Results", "Packages", "Reviews", "Book"].map((link) => (
-          <a key={link} href={link === "Book" ? "#quote" : `#${link.toLowerCase()}`}>
+        {["Home", "Services", "Results", "Packages", "Reviews", "Book"].map((link) => (
+          <a key={link} href={link === "Book" ? "#quote" : link === "Home" ? "#top" : `#${link.toLowerCase()}`}>
             {link}
           </a>
         ))}
       </nav>
-      <small>Website demo designed for premium detailing businesses.</small>
+      <small>Premium detailing, paint correction, and ceramic protection by appointment.</small>
     </footer>
   );
 }

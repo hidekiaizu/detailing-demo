@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { siteConfig } from "../data/siteConfig";
+import { BrandCarousel } from "./BrandCarousel";
 import { MagneticButton } from "./MagneticButton";
 
 export function Hero() {
@@ -33,6 +34,13 @@ export function Hero() {
             </motion.span>
           ))}
         </h1>
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 1.35 }}
+        >
+          <BrandCarousel className="brand-carousel--hero" />
+        </motion.div>
         <motion.p
           className="hero-copy"
           initial={{ opacity: 0, y: 22 }}

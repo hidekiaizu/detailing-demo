@@ -1,7 +1,7 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { siteConfig } from "../data/siteConfig";
 
-const links = ["About", "Services", "Results", "Packages", "Reviews"];
+const links = ["Results", "Services", "Packages", "Reviews"];
 
 export function Navbar() {
   const { scrollY } = useScroll();
